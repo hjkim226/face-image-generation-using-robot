@@ -50,23 +50,6 @@ A shift from boundary tracing to morphological skeletonization, ensuring single-
 - Hardware: Hanwha HCR-5 collaborative robot, compatible pen plotter attachment, webcam
 - API Access: Gemini-2.5-Flash (or equivalent MLLM; API key required)
 
-## Usage
-
-1. Configure the system settings in `config.py`, including robot IP address, MLLM API key, and stylistic parameters.
-
-2. Run the main pipeline:
-   ```
-   python main.py --input webcam --style default --flourish true
-   ```
-
-   - `--input`: Source for face capture (e.g., `webcam` or path to image file)
-   - `--style`: Artistic style (e.g., `default`, `abstract`)
-   - `--flourish`: Enable/disable theatrical movements (boolean)
-
-3. The system will capture frames, process the image, generate trajectories, and execute the drawing on the robot.
-
-For detailed examples and options, refer to the scripts in the `src/` directory.
-
 ## Citation
 
 If you use this code in your research, please cite the paper:
