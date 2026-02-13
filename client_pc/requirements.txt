@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+numpy
+pillow
+requests
+scikit-image
+imageio
+mediapipe
+python-dotenv
+google-genai
