@@ -1,6 +1,6 @@
 # FIGUR: Face Image Generation Using Robot
 
-This repository contains the implementation code for the paper "FIGUR: AI-Driven Collaborative Robotic System for Expressive Portrait Generation," accepted for ICAIIC 2026. FIGUR is an interactive system that integrates Multimodal Large Language Models (MLLMs) with collaborative robotics to generate personalized portrait drawings accompanied by expressive movements. The system combines real-time face detection, semantic abstraction, topological vectorization, and theatrical flourish gestures to enhance user engagement in human-robot interaction (HRI).
+This repository contains the implementation code for the paper "[FIGUR: AI-Driven Collaborative Robotic System for Expressive Portrait Generation](https://ieeexplore.ieee.org/document/11454283)" accepted for ICAIIC 2026. FIGUR is an interactive system that integrates Multimodal Large Language Models (MLLMs) with collaborative robotics to generate personalized portrait drawings accompanied by expressive movements. The system combines real-time face detection, semantic abstraction, topological vectorization, and theatrical flourish gestures to enhance user engagement in human-robot interaction (HRI).
 
 ## Overview
 
@@ -56,16 +56,15 @@ A shift from boundary tracing to morphological skeletonization, ensuring single-
 If you use this code in your research, please cite the paper:
 
 ```
-@article{figur202x,
-  title = {FIGUR: An Interactive AI-Enhanced Robotic Portrait System},
-  author = {Your Name},
-  journal = {Proceedings of International CS Conference},
-  year = {202X},
-  note = {Accepted for publication}
-}
-```
+@INPROCEEDINGS{11454283,
+  author={Kim, Hojeong and Son, Jinho},
+  booktitle={2026 International Conference on Artificial Intelligence in Information and Communication (ICAIIC)}, 
+  title={FIGUR: An AI-Driven Collaborative Robotic System for Expressive Portrait Generation}, 
+  year={2026},
+  pages={1231-1235},
+  doi={10.1109/ICAIIC68212.2026.11454283}}
 
-Will be replaced with the full citation once published.
+```
 
 ## License
 
